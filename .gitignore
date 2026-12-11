@@ -1,5 +1,0 @@
-inventory/hosts.yml
-.env
-.vault_pass
-*.pem
-*.retry
